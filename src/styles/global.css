@@ -1,0 +1,80 @@
+:root {
+  --el-component-size: 40px;
+}
+
+.el-card {
+  --el-card-border-radius: var(--radius);
+  --el-card-padding: 24px;
+}
+
+.el-message {
+  border-radius: var(--radius);
+}
+
+.el-notification {
+  --el-notification-radius: var(--radius);
+}
+
+.el-message-box {
+  --el-messagebox-border-radius: var(--radius);
+}
+
+.el-dropdown-menu {
+  border-radius: var(--radius);
+  padding: 6px;
+}
+
+.el-dropdown-menu__item {
+  border-radius: var(--radius-control);
+  margin: 2px 0;
+}
+
+.el-popover {
+  --el-popover-border-radius: var(--radius);
+}
+
+.el-select__popper,
+.el-select-dropdown {
+  border-radius: var(--radius);
+}
+
+.el-select-dropdown__list {
+  padding: 6px 8px;
+}
+
+.el-select-dropdown__item {
+  height: 38px;
+  line-height: 38px;
+  margin: 2px 0;
+  padding: 0 20px;
+  border-radius: var(--radius-control);
+}
+
+.el-button {
+  border-radius: var(--radius);
+}
+
+.el-input__wrapper,
+.el-textarea__inner,
+.el-select__wrapper {
+  border-radius: var(--radius-control);
+}
+
+.el-select__wrapper {
+  min-height: 40px;
+  padding: 4px 14px;
+}
+
+.el-drawer {
+  --el-drawer-padding-primary: 28px;
+}
+
+.el-drawer__header {
+  margin-bottom: 20px;
+}
+
+.el-pagination.is-background .el-pager li,
+.el-pagination.is-background .btn-prev,
+.el-pagination.is-background .btn-next {
+  border-radius: var(--radius-control);
+}
